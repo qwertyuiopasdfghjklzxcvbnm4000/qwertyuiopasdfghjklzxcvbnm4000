@@ -1,13 +1,27 @@
 # qwertyuiopasdfghjklzxcvbnm4000
 
-Hi, I'm qwertyuiopasdfghjklzxcvbnm4000. This profile is where I keep projects, experiments, and notes from things I'm building or learning.
+helllooo
 
-## Current Focus
+## Experience
 
-- Building practical software projects
-- Learning by shipping small, working things
-- Keeping this profile updated as the work evolves
+Honestly, I don't really know much about software engineering as a whole, as most of my experience comes from personal projects and my desire to build the stuff I want. NOT studying. Project-based is how I'd describe it ig.
+
+### Some things I've built
+
+You can look at my GitHub repos for stuff I've built, but the most major thing I've built is a full-stack streaming website. [HERE](https://github.com/altaccount123456/KCNSource)
+I built it as I went, and it worked well, though the stack isn't modern and it's stitched together. Learned a lot about web dev when building it, however. 
+
+
+
+## Interests
+- Computers
+- Cars 
+- Software Engineering
+- EAS
+- Weather
+- TWC stuffs 
+- AI in SWE
+
 
 ## Find Me
-
-- GitHub: [@qwertyuiopasdfghjklzxcvbnm4000](https://github.com/qwertyuiopasdfghjklzxcvbnm4000)
+- Discord: .plamb (feel free to contact, but say why)
